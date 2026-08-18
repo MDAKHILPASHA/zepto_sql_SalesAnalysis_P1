@@ -251,13 +251,12 @@ FROM zepto;
 
 ## Author
 
-**Nikhil Mamidala**  
+**md akhil pasha**  
 B.Tech – Data Science Student  
 
 ---
 
 ## GitHub Repository
-**Instagram**: [Follow me for daily tips and updates](https://www.instagram.com/nikhil_.mamidala?igsh=MTc5MHNreWgwaXJ2dw==)
-**LinkedIn**: [Connect with me professionally](https://www.linkedin.com/in/nikhil-mamidala-5324573a4/)
+**LinkedIn**: [Connect with me professionally](https://www.linkedin.com/in/md-akhil-pasha?utm_source=chatgpt.com)
 
 
