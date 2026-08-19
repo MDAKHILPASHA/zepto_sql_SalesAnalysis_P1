@@ -251,7 +251,7 @@ FROM zepto;
 
 ## Author
 
-**md akhil pasha**  
+**MD AKHIL PASHA**  
 B.Tech – Data Science Student  
 
 ---
